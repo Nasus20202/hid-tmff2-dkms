@@ -1,7 +1,7 @@
-%global commit 7a1274d25b2304deed326c5a43bf3617fedcb990
+%global commit de19c2c3a18e9d1d3dc4e89eae13d8413e3353d2
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commit_number 326
-%global git_date 20261110T203518Z
+%global commit_number 328
+%global git_date 20261122T232448Z
 
 Name:            hid-tmff2-dkms
 Version:         r%{commit_number}.%{shortcommit}
