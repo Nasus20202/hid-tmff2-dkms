@@ -8,7 +8,7 @@ on:
 jobs:
   check-and-build:
     name: Check & build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     permissions:
       contents: write
@@ -73,7 +73,7 @@ jobs:
 
   keepalive-job:
     name: Keepalive Workflow
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     permissions:
       contents: write
