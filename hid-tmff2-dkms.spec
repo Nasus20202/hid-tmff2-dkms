@@ -1,7 +1,7 @@
-%global commit null
+%global commit de19c2c3a18e9d1d3dc4e89eae13d8413e3353d2
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commit_number 
-%global git_date null
+%global commit_number 328
+%global git_date 20261122T232448Z
 
 Name:            hid-tmff2-dkms
 Version:         r%{commit_number}.%{shortcommit}
